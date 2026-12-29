@@ -13,7 +13,7 @@
     "bingSiteVerification": ""
   },
   "analitica": {
-    "cloudflareToken": ""
+    "cloudflareToken": "aaf2a1cfd6f44665821a7059fd430023"
   },
   "titular": { "nombre": "", "nif": "", "email": "" },
   "impuestos": { "impuestoElectrico": 0.0511269632, "iva": 0.21 },
